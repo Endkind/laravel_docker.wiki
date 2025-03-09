@@ -16,7 +16,7 @@ This repository offers different versions of the Docker Compose configuration fo
 
 - [**http**](Apache-http): Apache server serving the Laravel application over HTTP only.
 - [**http and https**](Apache-http_https): Apache server serving the Laravel application over both HTTP and HTTPS.
-- [**force https**](dApache-force_https): Apache server serving the Laravel application over HTTPS only and redirecting HTTP requests to HTTPS.
+- [**force https**](Apache-force_https): Apache server serving the Laravel application over HTTPS only and redirecting HTTP requests to HTTPS.
 
 ## Installation
 
