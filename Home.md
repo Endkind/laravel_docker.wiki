@@ -67,4 +67,4 @@ If you do not use the Scheduler and Queue in Laravel, you can remove these servi
 
 ## License
 
-This project is licensed under the MIT License. For more information, see the [LICENSE](LICENSE) file.
+This project is licensed under the MIT License. For more information, see the [LICENSE](https://github.com/Endkind/laravel_docker/blob/main/LICENSE) file.
