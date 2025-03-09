@@ -12,7 +12,7 @@ This repository contains a Docker Compose configuration to run a Laravel applica
 
 This repository offers different versions of the Docker Compose configuration for various web servers:
 
-### [Apache](docs/apache/README.md)
+### [Apache](Apache)
 
 - [**http**](docs/apache/http.md): Apache server serving the Laravel application over HTTP only.
 - [**http and https**](docs/apache/http_https.md): Apache server serving the Laravel application over both HTTP and HTTPS.
