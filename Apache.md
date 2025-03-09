@@ -4,9 +4,9 @@ This directory contains different versions of the Docker Compose configuration f
 
 ## Versions
 
-- [**http**](http.md): Apache server serving the Laravel application over HTTP only.
-- [**http and https**](http_https.md): Apache server serving the Laravel application over both HTTP and HTTPS.
-- [**force https**](force_https.md): Apache server serving the Laravel application over HTTPS only and redirecting HTTP requests to HTTPS.
+- [**http**](Apache/http): Apache server serving the Laravel application over HTTP only.
+- [**http and https**](Apache/http_https): Apache server serving the Laravel application over both HTTP and HTTPS.
+- [**force https**](Apache/force_https): Apache server serving the Laravel application over HTTPS only and redirecting HTTP requests to HTTPS.
 
 ## Installation
 
